@@ -21,10 +21,12 @@ A local LLM suggests survey codes and quotes a supporting passage. Researchers r
 
 ### Airport Survey Scheduler
 
-An interactive fieldwork planning demo that selects 18 synthetic flights across three interviewer shifts, verifies route and carrier quotas, and exports the schedule as CSV. Replace one shift to see how the scheduler preserves every flight assignment on the other two.
+My Python scheduler plans interviewer shifts and selects flight samples from Excel workbooks. It checks exact Domestic/International × Schengen targets, respects blocked dates and satellite gate rules, and validates the exported workbook.
 
-**JavaScript · Constraint-based scheduling · Data validation**  
-[Open the live demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [View source and methodology](https://github.com/Nebuchedeser/airport-survey-scheduler)
+The synthetic browser demo shows how replacing one shift can preserve the other flight assignments and exports the updated schedule as CSV.
+
+**Python · OR-Tools CP-SAT · Excel workbook validation**  
+[Open the live demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [Demo source and workbook methodology](https://github.com/Nebuchedeser/airport-survey-scheduler#workbook-workflow)
 
 ### Movie Industry Analytics
 
