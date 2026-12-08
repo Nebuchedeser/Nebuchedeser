@@ -4,7 +4,7 @@ I build tools for survey research, evaluate language models, and develop data pi
 
 **MSc Data Science** · Deree – The American College of Greece
 
-[Selected projects](#selected-projects) · [Airport scheduling demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [LinkedIn](https://www.linkedin.com/in/nikitasvaltadoros/)
+[Selected projects](#selected-projects) · [Airport scheduling demo](https://nebuchedeser.github.io/airport-survey-scheduler/?v=2) · [LinkedIn](https://www.linkedin.com/in/nikitasvaltadoros/)
 
 ## Selected projects
 
@@ -26,7 +26,7 @@ My Python scheduler plans interviewer shifts and selects flight samples from Exc
 The synthetic browser demo shows how replacing one shift can preserve the other flight assignments and exports the updated schedule as CSV.
 
 **Python · OR-Tools CP-SAT · Excel workbook validation**  
-[Open the live demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [Demo source and workbook methodology](https://github.com/Nebuchedeser/airport-survey-scheduler#workbook-workflow)
+[Open the live demo](https://nebuchedeser.github.io/airport-survey-scheduler/?v=2) · [Demo source and workbook methodology](https://github.com/Nebuchedeser/airport-survey-scheduler#workbook-workflow)
 
 ### Movie Industry Analytics
 
