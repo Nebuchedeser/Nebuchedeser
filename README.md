@@ -2,7 +2,9 @@
 
 I build tools for survey research, evaluate language models, and develop data pipelines that feed reproducible analyses and dashboards.
 
-[Selected projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/nikitasvaltadoros/)
+**MSc Data Science** · Deree – The American College of Greece
+
+[Selected projects](#selected-projects) · [Airport scheduling demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [LinkedIn](https://www.linkedin.com/in/nikitasvaltadoros/)
 
 ## Selected projects
 
@@ -16,6 +18,13 @@ A local LLM suggests survey codes and quotes a supporting passage. Researchers r
 
 **Python · Streamlit · llama.cpp · Docker**  
 [Repository and benchmark](https://github.com/Nebuchedeser/survey-coding-studio) · [Try the demo](https://github.com/Nebuchedeser/survey-coding-studio#try-it-locally)
+
+### Airport Survey Scheduler
+
+An interactive fieldwork planning demo that selects 18 synthetic flights across three interviewer shifts, verifies route and carrier quotas, and exports the schedule as CSV. Replace one shift to see how the scheduler preserves every flight assignment on the other two.
+
+**JavaScript · Constraint-based scheduling · Data validation**  
+[Open the live demo](https://nebuchedeser.github.io/airport-survey-scheduler/) · [View source and methodology](https://github.com/Nebuchedeser/airport-survey-scheduler)
 
 ### Movie Industry Analytics
 
