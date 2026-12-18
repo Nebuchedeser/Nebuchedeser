@@ -1,0 +1,127 @@
+{
+  "opencv": "4.11.0",
+  "numpy": "2.3.5",
+  "development": {
+    "training_inventory": 335,
+    "validation_count": 54
+  },
+  "reference_crops": {
+    "top": [
+      [
+        "000.png",
+        113,
+        352,
+        252,
+        486
+      ],
+      [
+        "024.png",
+        125,
+        363,
+        263,
+        498
+      ],
+      [
+        "049.png",
+        128,
+        361,
+        266,
+        497
+      ]
+    ],
+    "bottom": [
+      [
+        "000.png",
+        116,
+        603,
+        256,
+        670
+      ]
+    ]
+  },
+  "thresholds": {
+    "template": {
+      "top": {
+        "x_from_bottle": 3.5,
+        "y_from_bottle": 369.0,
+        "angle": 0.0,
+        "period": 360,
+        "score_min": 0.693226,
+        "dx_max": 11.205,
+        "dy_max": 25.41,
+        "angle_max": 10.0,
+        "candidates": 54,
+        "used": 54
+      },
+      "bottom": {
+        "x_from_bottle": 5.0,
+        "y_from_bottle": 585.5,
+        "angle": 0.0,
+        "period": 360,
+        "score_min": 0.645846,
+        "dx_max": 11.205,
+        "dy_max": 17.91,
+        "angle_max": 10.0,
+        "candidates": 54,
+        "used": 54
+      }
+    },
+    "edges": {
+      "top": {
+        "x_from_bottle": 4.416603088378906,
+        "y_from_bottle": 370.0,
+        "angle": -0.4475860595703125,
+        "period": 90,
+        "score_min": 0.796544,
+        "dx_max": 11.54,
+        "dy_max": 25.485,
+        "angle_max": 7.0,
+        "candidates": 54,
+        "used": 54
+      },
+      "bottom": {
+        "x_from_bottle": 6.304069519042969,
+        "y_from_bottle": 585.1687316894531,
+        "angle": -0.8558578491210938,
+        "period": 180,
+        "score_min": 0.752773,
+        "dx_max": 11.009,
+        "dy_max": 16.536,
+        "angle_max": 7.0,
+        "candidates": 54,
+        "used": 54
+      }
+    },
+    "edges_closed": {
+      "top": {
+        "x_from_bottle": 4.8873443603515625,
+        "y_from_bottle": 368.99993896484375,
+        "angle": -1.1934967041015625,
+        "period": 90,
+        "score_min": 0.493796,
+        "dx_max": 10.0,
+        "dy_max": 27.72,
+        "angle_max": 7.0,
+        "candidates": 45,
+        "used": 45
+      },
+      "bottom": {
+        "x_from_bottle": 6.0513916015625,
+        "y_from_bottle": 584.5485229492188,
+        "angle": -0.8814010620117188,
+        "period": 180,
+        "score_min": 0.756812,
+        "dx_max": 10.771,
+        "dy_max": 16.391,
+        "angle_max": 7.0,
+        "candidates": 53,
+        "used": 53
+      }
+    }
+  },
+  "validation_flags": {
+    "template": 4,
+    "edges": 4,
+    "edges_closed": 12
+  }
+}

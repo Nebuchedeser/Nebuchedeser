@@ -1,0 +1,5 @@
+data/
+.venv/
+__pycache__/
+/bottle_predictions.csv
+/neck_comparison.csv

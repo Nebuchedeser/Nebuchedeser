@@ -1,0 +1,413 @@
+{
+  "images": 330,
+  "split_counts": {
+    "good": 94,
+    "logical_anomalies": 142,
+    "structural_anomalies": 94
+  },
+  "target_images": 54,
+  "other_anomalies": 182,
+  "subtypes": {
+    "missing_bottom_label": 24,
+    "missing_top_label": 24,
+    "empty_bottle": 12,
+    "misplaced_fruit_icon": 10,
+    "missing_fruit_icon": 5,
+    "misplaced_label_top": 5,
+    "misplaced_label_bottom": 4,
+    "swapped_labels": 12,
+    "wrong_fill_level_not_enough": 24,
+    "wrong_fill_level_too_much": 12,
+    "wrong_juice_type": 22,
+    "contamination": 27,
+    "incomplete_fruit_icon": 11,
+    "unknown_fruit_icon": 6,
+    "juice_color": 14,
+    "label_text_incomplete": 6,
+    "damaged_label": 21,
+    "rotated_label": 9
+  },
+  "methods": {
+    "template": {
+      "by_class": {
+        "missing": {
+          "correct_type": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "any_flag": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 0,
+            "n": 94,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.03926207629154474
+            ]
+          }
+        },
+        "misplaced": {
+          "correct_type": {
+            "hits": 3,
+            "n": 9,
+            "fraction": 0.3333333333333333,
+            "wilson95": [
+              0.1205838183869109,
+              0.6457978644196036
+            ]
+          },
+          "any_flag": {
+            "hits": 9,
+            "n": 9,
+            "fraction": 1.0,
+            "wilson95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 12,
+            "n": 94,
+            "fraction": 0.1276595744680851,
+            "wilson95": [
+              0.0745581387525017,
+              0.20999872657098903
+            ]
+          }
+        },
+        "rotated": {
+          "correct_type": {
+            "hits": 9,
+            "n": 9,
+            "fraction": 1.0,
+            "wilson95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "any_flag": {
+            "hits": 9,
+            "n": 9,
+            "fraction": 1.0,
+            "wilson95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 0,
+            "n": 94,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.03926207629154474
+            ]
+          }
+        }
+      },
+      "target_reject": {
+        "hits": 54,
+        "n": 54,
+        "fraction": 1.0,
+        "wilson95": [
+          0.9335864119091037,
+          1.0
+        ]
+      },
+      "normal_false_alarm": {
+        "hits": 12,
+        "n": 94,
+        "fraction": 0.1276595744680851,
+        "wilson95": [
+          0.0745581387525017,
+          0.20999872657098903
+        ]
+      },
+      "other_anomaly_flag": {
+        "hits": 58,
+        "n": 182,
+        "fraction": 0.31868131868131866,
+        "wilson95": [
+          0.25533140413565536,
+          0.38952717360679034
+        ]
+      },
+      "exact_target_set": {
+        "hits": 46,
+        "n": 54,
+        "fraction": 0.8518518518518519,
+        "wilson95": [
+          0.7339988471639411,
+          0.9229693686239466
+        ]
+      }
+    },
+    "edges": {
+      "by_class": {
+        "missing": {
+          "correct_type": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "any_flag": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 0,
+            "n": 94,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.03926207629154474
+            ]
+          }
+        },
+        "misplaced": {
+          "correct_type": {
+            "hits": 6,
+            "n": 9,
+            "fraction": 0.6666666666666666,
+            "wilson95": [
+              0.3542021355803963,
+              0.879416181613089
+            ]
+          },
+          "any_flag": {
+            "hits": 9,
+            "n": 9,
+            "fraction": 1.0,
+            "wilson95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 14,
+            "n": 94,
+            "fraction": 0.14893617021276595,
+            "wilson95": [
+              0.0908404795865941,
+              0.2345988505755543
+            ]
+          }
+        },
+        "rotated": {
+          "correct_type": {
+            "hits": 2,
+            "n": 9,
+            "fraction": 0.2222222222222222,
+            "wilson95": [
+              0.06322510711784671,
+              0.5474110308930111
+            ]
+          },
+          "any_flag": {
+            "hits": 3,
+            "n": 9,
+            "fraction": 0.3333333333333333,
+            "wilson95": [
+              0.1205838183869109,
+              0.6457978644196036
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 0,
+            "n": 94,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.03926207629154474
+            ]
+          }
+        }
+      },
+      "target_reject": {
+        "hits": 48,
+        "n": 54,
+        "fraction": 0.8888888888888888,
+        "wilson95": [
+          0.7780529897881872,
+          0.9480697750300044
+        ]
+      },
+      "normal_false_alarm": {
+        "hits": 14,
+        "n": 94,
+        "fraction": 0.14893617021276595,
+        "wilson95": [
+          0.0908404795865941,
+          0.2345988505755543
+        ]
+      },
+      "other_anomaly_flag": {
+        "hits": 44,
+        "n": 182,
+        "fraction": 0.24175824175824176,
+        "wilson95": [
+          0.18530911631541072,
+          0.30888340349958787
+        ]
+      },
+      "exact_target_set": {
+        "hits": 42,
+        "n": 54,
+        "fraction": 0.7777777777777778,
+        "wilson95": [
+          0.6506132834036111,
+          0.8680458343236688
+        ]
+      }
+    },
+    "edges_closed": {
+      "by_class": {
+        "missing": {
+          "correct_type": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "any_flag": {
+            "hits": 36,
+            "n": 36,
+            "fraction": 1.0,
+            "wilson95": [
+              0.9035813714055363,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 26,
+            "n": 94,
+            "fraction": 0.2765957446808511,
+            "wilson95": [
+              0.1963001972899988,
+              0.37443392190409563
+            ]
+          }
+        },
+        "misplaced": {
+          "correct_type": {
+            "hits": 2,
+            "n": 9,
+            "fraction": 0.2222222222222222,
+            "wilson95": [
+              0.06322510711784671,
+              0.5474110308930111
+            ]
+          },
+          "any_flag": {
+            "hits": 9,
+            "n": 9,
+            "fraction": 1.0,
+            "wilson95": [
+              0.7008549515804559,
+              1.0
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 15,
+            "n": 94,
+            "fraction": 0.1595744680851064,
+            "wilson95": [
+              0.09915613688605254,
+              0.24672442569542472
+            ]
+          }
+        },
+        "rotated": {
+          "correct_type": {
+            "hits": 0,
+            "n": 9,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.2991450484195441
+            ]
+          },
+          "any_flag": {
+            "hits": 3,
+            "n": 9,
+            "fraction": 0.3333333333333333,
+            "wilson95": [
+              0.1205838183869109,
+              0.6457978644196036
+            ]
+          },
+          "normal_false_alarm": {
+            "hits": 0,
+            "n": 94,
+            "fraction": 0.0,
+            "wilson95": [
+              0.0,
+              0.03926207629154474
+            ]
+          }
+        }
+      },
+      "target_reject": {
+        "hits": 48,
+        "n": 54,
+        "fraction": 0.8888888888888888,
+        "wilson95": [
+          0.7780529897881872,
+          0.9480697750300044
+        ]
+      },
+      "normal_false_alarm": {
+        "hits": 39,
+        "n": 94,
+        "fraction": 0.4148936170212766,
+        "wilson95": [
+          0.32055034593510945,
+          0.5159197947102598
+        ]
+      },
+      "other_anomaly_flag": {
+        "hits": 101,
+        "n": 182,
+        "fraction": 0.554945054945055,
+        "wilson95": [
+          0.48234923344870784,
+          0.6252693793566118
+        ]
+      },
+      "exact_target_set": {
+        "hits": 37,
+        "n": 54,
+        "fraction": 0.6851851851851852,
+        "wilson95": [
+          0.5525655517520491,
+          0.7932071933994709
+        ]
+      }
+    }
+  }
+}

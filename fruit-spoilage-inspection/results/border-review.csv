@@ -1,0 +1,25 @@
+review_id,validation_image,fruit_body_visible_in_border
+1,images/Apple__Rotten/0153.png,yes
+2,images/Orange__Rotten/0027.jpg,no clear fruit
+3,images/Orange__Rotten/0193.png,yes
+4,images/Apple__Healthy/0179.png,yes
+5,images/Apple__Healthy/0082.png,yes
+6,images/Orange__Healthy/0086.png,yes
+7,images/Apple__Healthy/0017.png,yes
+8,images/Apple__Healthy/0136.jpg,yes
+9,images/Apple__Rotten/0208.png,yes
+10,images/Orange__Healthy/0198.png,yes
+11,images/Apple__Rotten/0083.jpg,no clear fruit
+12,images/Orange__Healthy/0117.png,yes
+13,images/Orange__Healthy/0202.jpg,yes
+14,images/Apple__Healthy/0172.png,yes
+15,images/Apple__Rotten/0214.png,yes
+16,images/Orange__Rotten/0072.png,yes
+17,images/Apple__Rotten/0157.png,yes
+18,images/Orange__Rotten/0157.png,yes
+19,images/Orange__Rotten/0116.jpg,no clear fruit
+20,images/Orange__Healthy/0009.jpg,yes
+21,images/Orange__Healthy/0093.jpg,yes
+22,images/Apple__Rotten/0138.png,yes
+23,images/Orange__Rotten/0009.png,yes
+24,images/Apple__Healthy/0187.png,no clear fruit
