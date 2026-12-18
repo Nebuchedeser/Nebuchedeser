@@ -44,15 +44,15 @@ In this team capstone, we compared recommendation classifiers using reviews from
 
 ## Machine vision
 
-Two MSc projects using Python and OpenCV. Both include interactive viewers and per-image predictions.
+**Python · OpenCV · scikit-learn**
 
 ### [Bottle label inspection](https://github.com/Nebuchedeser/Nebuchedeser/tree/main/bottle-label-inspection)
 
-We compared template matching with Canny edges to find missing, misplaced and rotated labels. Templates flagged **54 of 54 target bottles** and identified the exact faults on 46. They also flagged 12 of 94 normal bottles, mostly because of the lower text label.
+An OpenCV pipeline checks juice bottles for missing, misplaced or rotated labels. Template matching flagged **all 54 bottles with label faults** and identified the exact faults on 46. Of 12 false alarms across 94 normal bottles, 11 involved the lower text label.
 
 ### [Fruit spoilage classification](https://github.com/Nebuchedeser/Nebuchedeser/tree/main/fruit-spoilage-inspection)
 
-A logistic regression model reached **83.5% accuracy** on 176 apple and orange photos. Using only the image border still gave 82.4%. A closer look showed that 20 of 24 reviewed borders contained part of the fruit, making it hard to isolate the role of the background.
+Logistic regression classified healthy and rotten apples and oranges with **83.5% accuracy** on 176 test photos. Using only the image border still gave 82.4%. A review of 24 border crops found fruit in 20, so the score alone can’t tell us how much the models relied on the background.
 
 ## More work
 

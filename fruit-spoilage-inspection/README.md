@@ -1,8 +1,6 @@
-# Fruit Segmentation and Spoilage Classification in Apples and Oranges
+# Fruit spoilage classification
 
-ITC6109 Machine Vision, December 2026
-
-**How much of a spoilage prediction comes from the fruit itself?** Separate logistic regression models for apples and oranges used four different regions or feature sets. The whole image gave the highest accuracy on the original test photos, but cropping to the border cost just two correct predictions.
+Separate logistic regression models classify apples and oranges as healthy or rotten. The models trained on whole images correctly classified **147 of 176 test photos**. Models using only the outer border got 145 right. To investigate what the models could see, we compared four feature sets on the same images under three conditions.
 
 | Input | Original | Dimmed | Blurred |
 |---|---:|---:|---:|
@@ -13,7 +11,7 @@ ITC6109 Machine Vision, December 2026
 
 Each column counts correct classifications of the same 176 photos. The [border review](results/border-review.csv) found visible fruit in 20 of 24 validation crops. The border model could therefore use fruit pixels as well as background cues. Testing on new camera setups would help separate those effects.
 
-[Predictions](results/predictions.csv) · [Metrics](results/metrics.json) · [Experiment](fruit.py)
+[Predictions](results/predictions.csv) · [Metrics](results/metrics.json) · [Source code](fruit.py)
 
 ## Setup
 
@@ -37,7 +35,7 @@ The photos are excluded from Git. [The sample manifest](results/split.json) list
 
 The second option requests the images one at a time over the internet. Rerun it after an interruption to verify the existing files and resume. Use the original Kaggle archive if individual downloads are unavailable. With all photos present, python get_data.py checks the files against their saved SHA-256 checksums without downloading them.
 
-## Experiment
+## Run the evaluation
 
     python fruit.py
 
@@ -45,7 +43,7 @@ The script checks the masks, fits separate apple and orange models and evaluates
 
 We grouped related photos once during data preparation. The experiment reads those group assignments from results/split.json. It contains 528 training, 176 validation and 176 test photos. Reusing the split makes comparisons consistent. The supplied predictions.csv contains the original per-image measurements. Metrics and the visual checks are in results/.
 
-## Reading fruit.py
+## Classification pipeline
 
 1. `read_photo` opens a photo with `cv.imread` and resizes it. If OpenCV cannot open a photo, the script stops and names the file.
 2. `segment` compares the pixels with colors near the margins. Otsu chooses the threshold. Opening removes small specks and closing joins nearby regions. If no component passes the size and position checks, the program uses a central ellipse.
@@ -62,3 +60,5 @@ This command opens a window that shows how the program finds the fruit. Use the 
 Blue shows the approximate AI-traced reference, green the selected region and orange the locally dark patches. The outlines were not independently reviewed by a person. Orange marks do not identify confirmed damage.
 
 Try Photo 8 for a close fit, 11 for the fallback ellipse and 23 for the apple on a tray. Changing the Canny sliders affects the edge view only. Changing Mask affects the selected region. The saved results stay the same.
+
+*Developed as part of the MSc Data Science course ITC6109 Machine Vision at Deree, The American College of Greece, December 2026.*

@@ -1,14 +1,12 @@
-# Detecting Missing, Misplaced and Rotated Labels on Juice Bottles
+# Bottle label inspection
 
-ITC6109 Machine Vision, December 2026
-
-Can a computer spot a faulty bottle label by its outline alone? We compared the outline with a second method that checks the printed design. Both methods inspect the upper fruit label and the lower text label.
+This OpenCV pipeline locates the bottle neck, then checks the position and rotation of two labels. It compares template matching on the printed artwork with rectangle detection using Canny edges.
 
 **Template matching flagged all 54 bottles with target faults.** It identified the exact fault set on 46 and raised 12 false alarms on 94 normal bottles. Eleven false alarms involved the lower text label. Canny edges caught more misplaced labels (6 of 9 versus 3 of 9), so the preferred method depends on which errors matter most.
 
 [Results](#reading-the-results) · [Per-bottle predictions](results/test_predictions.csv) · [Detector](bottle.py)
 
-## Run the project
+## Setup
 
 1. From this directory, place the [MVTec LOCO AD juice bottle category](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) in `data/juice_bottle/`. It should contain `train/`, `validation/`, `test/`, `ground_truth/` and `defects_config.json`. The images and masks are excluded from Git. You can inspect the saved predictions and run `python results/intervals.py` without downloading the dataset.
 2. Use Python 3.12. On macOS or Linux, run these commands to set up the environment.
@@ -24,7 +22,7 @@ Can a computer spot a faulty bottle label by its outline alone? We compared the 
 
    For the commands below, Windows users can replace `python` with `.\.venv\Scripts\python.exe`. On Mac or Linux, repeat the activation command each time you open a new terminal.
 
-3. Choose the viewer, the main study or the optional comparison. After setup all three run offline. The viewer needs a desktop with a display and the regular OpenCV package in the requirements file.
+3. Choose the viewer, the full evaluation or the optional comparison. After setup all three run offline. The viewer needs a desktop with a display and the regular OpenCV package in the requirements file.
 
 ### See one example
 
@@ -53,9 +51,9 @@ This optional run reads the reference CSV and calibration, computes the automati
 | False alarms out of 94 | 12 → 13 | 14 → 15 | 39 → 41 |
 | Changed bottle verdicts out of 330 | 9 | 9 | 10 |
 
-The comparison uses the limits from the original calibration. The main study below still uses 36. The separate comparison leaves the reference files intact.
+The comparison uses the limits from the original calibration. The full evaluation uses a fixed threshold of 36. The separate comparison leaves the reference files intact.
 
-### Repeat the full study
+### Evaluate all 330 test images
 
     python bottle.py
 
@@ -87,19 +85,21 @@ A correct fault name can appear alongside a wrong warning. Exact agreement requi
 
 ## Code map
 
-Keep the four Python files together. Start with `bottle.py` for the main study or viewer.
+Keep the four Python files together. Start with `bottle.py` for the full evaluation or viewer.
 
 1. **bottle.py** processes one photograph. Read `detect` first. It finds the neck and checks both labels with the three settings. Follow `template_match` to see the artwork search, or `find_rectangle` to see how Canny edges become boxes. Then read `classify` to see how the program names a fault.
 2. **study.py** runs the experiment. It calibrates the limits on the validation photographs, checks predictions against the masks, writes the CSV and prints a summary. It calls the same functions in `bottle.py` for every image.
 3. **viewer.py** displays the measurements and handles the sliders. It uses the same detector with saved limits. It leaves the experiment files alone.
 4. **thresholds.py** provides the mask images for the viewer. Run it separately to compare the neck thresholds on all test photos.
 
-The separate `results/intervals.py` is optional and only calculates statistics for the study.
+`results/intervals.py` computes 95% Wilson intervals from the saved counts.
 
 ## Dataset and credit
 
-The study used 335 training images as a reference pool, 54 validation images and 330 test images in one fixed camera setup. The original project records the [pinned mirror](https://huggingface.co/datasets/Rafa612/mvtec_loco/tree/839fee8178c10d2e50afddc671238ba85d9975d9/juice_bottle) used for test data.
+The pipeline used 335 training images as a reference pool, 54 validation images and 330 test images in one fixed camera setup. The [pinned mirror](https://huggingface.co/datasets/Rafa612/mvtec_loco/tree/839fee8178c10d2e50afddc671238ba85d9975d9/juice_bottle) provides the test data.
 
 Photographs and masks © 2022 MVTec Software GmbH. The dataset is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Keep `data/juice_bottle/readme.txt` and `license.txt` with the images.
 
 Paul Bergmann, Kilian Batzner, Michael Fauser, David Sattlegger and Carsten Steger (2022). [Beyond Dents and Scratches. Logical Constraints in Unsupervised Anomaly Detection and Localization](https://doi.org/10.1007/s11263-022-01578-9). International Journal of Computer Vision.
+
+*Developed as part of the MSc Data Science course ITC6109 Machine Vision at Deree, The American College of Greece, December 2026.*
